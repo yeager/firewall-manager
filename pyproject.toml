@@ -17,3 +17,7 @@ firewall-manager = "firewall_manager.app:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/firewall-manager.svg", "data/icons/io.github.yeager.FirewallManager.svg", "data/icons/se.danielnylander.firewall-manager.svg"]
+"share/applications" = ["data/se.danielnylander.firewall-manager.desktop", "data/io.github.yeager.FirewallManager.desktop"]
