@@ -1,0 +1,12 @@
+{
+  "name": "firewall-manager",
+  "version": "0.1.5",
+  "module": "firewall_manager",
+  "python_path": "src",
+  "entry": "firewall_manager.app:main",
+  "icon": "io.github.yeager.FirewallManager",
+  "description": "Firewall Manager \u2014 GTK4/Adwaita frontend for UFW",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
